@@ -1,0 +1,15 @@
+# Entornos virtuales
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Postman / Entornos locales
+.env
